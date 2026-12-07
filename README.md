@@ -74,7 +74,7 @@ AI engineer building and deploying NLP/LLM applications
 ## 🎓 Background
 
 - **Education:** BS Artificial Intelligence, Ghazi University (2025–2029)
-- **Certifications:** Google IT Automation with Python Professional Certificate ([credential](https://www.coursera.org/account/accomplishments/specialization/WD7H4D5P9PVF)) · TEVTA Certified Computer Operator
+- **Certifications:** Google AI Essentials Specialization ([credential](https://www.coursera.org/account/accomplishments/specialization/VS0KD7LCRQSO)) · Google IT Automation with Python Professional Certificate ([credential](https://www.coursera.org/account/accomplishments/specialization/WD7H4D5P9PVF)) · TEVTA Certified Computer Operator
 
 ## 🤝 Open to
 
